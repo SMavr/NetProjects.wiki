@@ -1,4 +1,4 @@
 Welcome to the NetProjects wiki!
 
 Status
-![.github/workflows/CI.yml](https://github.com/SMavr/NetProjects/workflows/.github/workflows/CI.yml/badge.svg)
+![.NET Core](https://github.com/SMavr/NetProjects/workflows/.NET%20Core/badge.svg)
